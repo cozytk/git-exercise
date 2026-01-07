@@ -4,18 +4,19 @@ Git 워크플로우 실습 - 기본 함수 구현하기
 이 파일의 TODO 부분을 완성하고, VSCode에서 Git을 사용해
 변경사항을 커밋하고 Push 해보세요!
 """
-
+test_variable2 = "This is a test variable."
 
 def calculate_sum(a: int, b: int) -> int:
     """
     두 정수의 합을 반환합니다.
 
     Args:
-        a: 첫 번째 정수
+        a: 첫 번째 정수 
         b: 두 번째 정수
 
     Returns:
         두 정수의 합
+        
 
     Example:
         >>> calculate_sum(1, 2)
@@ -23,8 +24,9 @@ def calculate_sum(a: int, b: int) -> int:
         >>> calculate_sum(-1, 1)
         0
     """
+    sum = a + b
     # TODO: 두 수의 합을 반환하는 코드를 작성하세요
-    pass
+    return sum 
 
 
 def calculate_average(numbers: list) -> float:
@@ -44,7 +46,9 @@ def calculate_average(numbers: list) -> float:
         15.0
     """
     # TODO: 리스트의 평균을 계산하여 반환하는 코드를 작성하세요
-    pass
+    for i in len(numbers):
+        avg = sum(numbers) / len(numbers)   
+    return avg
 
 
 def find_max(numbers: list) -> int:
@@ -64,7 +68,8 @@ def find_max(numbers: list) -> int:
         -1
     """
     # TODO: 리스트에서 최대값을 찾아 반환하는 코드를 작성하세요
-    pass
+    max_value = max(numbers)
+    return max_value
 
 
 if __name__ == "__main__":
